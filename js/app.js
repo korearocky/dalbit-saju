@@ -8,7 +8,7 @@
   /* ================== 설정 (여기만 바꾸면 됩니다) ================== */
   var CONFIG = {
     brand: "달빛사주",
-    price: "1인 6,000원 / 2인 9,900원",
+    price: "1인 6,000원 / 2인 9,900원 (서비스 궁합 포함)",
     // 주문/문의 링크 — 비워 두면 모달에 '주문 내용 복사' 안내만 보입니다.
     links: {
       littly: "",        // 예) "https://litt.ly/..."
@@ -241,7 +241,7 @@
     $("ohangBars").innerHTML = model.ohaeng.rows.map(function (row) {
       return '<div class="bar-row">' +
         '<span class="bar-elem" style="color:' + row.color + '">' + row.key + "</span>" +
-        '<span class="bar-track"><i class="bar-fill" style="width:' + Math.max(row.pct, 2) + "%;background:" + row.color + '"></i></span>' +
+        '<span class="bar-track" style="display:block"><i class="bar-fill" style="display:block;height:100%;width:' + (row.pct > 0 ? Math.max(row.pct, 4) : 0) + "%;background:" + row.color + '"></i></span>' +
         '<span class="bar-pct">' + row.pct + "%</span>" +
         "</div>";
     }).join("");
