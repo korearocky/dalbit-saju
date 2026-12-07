@@ -170,8 +170,8 @@ select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.o
 .bars{display:flex;flex-direction:column;gap:10px}
 .bar-row{display:grid;grid-template-columns:26px 1fr 42px;align-items:center;gap:9px}
 .bar-elem{font-family:"Gowun Batang",serif;font-size:15px;font-weight:700;text-align:center}
-.bar-track{height:12px;border-radius:999px;background:#F6F0F3;overflow:hidden}
-.bar-fill{height:100%;border-radius:999px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.bar-track{display:block;height:12px;border-radius:999px;background:#F6F0F3;overflow:hidden}
+.bar-fill{display:block;height:100%;border-radius:999px;transition:width .7s cubic-bezier(.2,.8,.2,1)}
 .bar-pct{font-size:12px;color:var(--muted);text-align:right}
 .lack-box{margin-top:14px;background:var(--grad-soft);border:1px solid #F0E3EE;border-radius:16px;padding:14px}
 .lack-title{font-size:13.5px;font-weight:700;color:var(--mauve-deep);margin-bottom:6px}
