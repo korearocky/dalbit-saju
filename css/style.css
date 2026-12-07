@@ -293,6 +293,11 @@ select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.o
   width:32px;height:32px;border-radius:50%;font-size:14px;cursor:pointer}
 .modal-title{font-family:"Gowun Batang",serif;font-size:20px}
 .modal-sub{font-size:13px;color:var(--ink-2);margin-top:8px;line-height:1.65}
+.modal-sub b{color:#6F5C86}
+.modal-notice{margin-top:11px;background:#FBF4FB;border:1px solid #EDDFEB;border-radius:13px;padding:10px 12px}
+.modal-notice p{font-size:11.8px;color:var(--ink-2);line-height:1.6;margin:0}
+.modal-notice p + p{margin-top:5px}
+.modal-notice b{color:#8E5F62}
 .order-links{display:flex;flex-direction:column;gap:8px;margin:14px 0 4px}
 .order-links a{display:block;text-align:center;text-decoration:none;background:var(--grad);color:#fff;
   border-radius:14px;padding:13px;font-weight:700;font-size:14.5px}

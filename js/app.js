@@ -8,7 +8,7 @@
   /* ================== 설정 (여기만 바꾸면 됩니다) ================== */
   var CONFIG = {
     brand: "달빛사주",
-    price: "1인 6,000원 / 2인 9,900원 (서비스 궁합 포함)",
+    price: "1인 5,000원 / 2인+궁합 9,000원 / 1인 3년 풀패키지 12,000원",
     // 주문/문의 링크 — 비워 두면 모달에 '주문 내용 복사' 안내만 보입니다.
     links: {
       littly: "",        // 예) "https://litt.ly/..."
@@ -346,7 +346,7 @@
         (input.leap ? " 윤달" : "") + ")",
       "· 태어난 시간: " + (input.hour === null ? "모름" : pad(input.hour) + ":" + pad(input.minute || 0)),
       "· 사주: " + [s.text.yearPillar, s.text.monthPillar, s.text.dayPillar, s.text.hourPillar || "시주모름"].join(" "),
-      "· 상품: 2026~2027 맞춤 사주 심화 리포트 (" + CONFIG.price + ")"
+      "· 상품: 맞춤 사주 심화 리포트 (" + CONFIG.price + ")"
     ];
     return lines.join("\n");
   }
